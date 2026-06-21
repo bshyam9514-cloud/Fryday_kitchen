@@ -4,9 +4,11 @@ A one-page cloud kitchen website for FryDay Kitchen — built with a retro diner
 
 ## Features
 
-- Interactive food icons (click to see dish details + order via WhatsApp)
+- Interactive food icons (click to see dish details + order via WhatsApp) — now 8 categories including Momos & Mojito
 - WhatsApp order button throughout the page
 - QR code that opens WhatsApp directly
+- Custom logo
+- Privacy Policy, Terms & Conditions, Refund Policy, and Contact/About pages
 - Fully responsive (mobile-first)
 - No frameworks — pure HTML, CSS, JS
 
@@ -14,21 +16,24 @@ A one-page cloud kitchen website for FryDay Kitchen — built with a retro diner
 
 ```
 fryday-kitchen/
-├── index.html   ← Main page
-├── style.css    ← All styles
-├── script.js    ← Interactions, popup, QR
+├── index.html            ← Main page
+├── contact.html          ← Contact / About page
+├── privacy-policy.html   ← Privacy Policy
+├── terms.html            ← Terms & Conditions
+├── refund-policy.html    ← Refund / Cancellation Policy
+├── style.css             ← All styles
+├── script.js             ← Interactions, popup, QR
+├── assets/
+│   └── logo.png           ← Your logo
 └── README.md
 ```
 
-## Setup Before Deploying
+## Before You Deploy — Update These Placeholders
 
-1. **Update your WhatsApp number** in `script.js`:
-   ```js
-   const WHATSAPP_URL = 'https://wa.me/91XXXXXXXXXX?text=...';
-   ```
-   Replace `91XXXXXXXXXX` with your country code + number.
-
-2. Also update the `href` links in `index.html` — search for `wa.me/919999999999` and replace all instances.
+1. **Contact page** (`contact.html`) — replace the placeholder address, email, and hours with your real details.
+2. **WhatsApp number** — already set to `917845645254` across the site. If this changes, update it in:
+   - `script.js` (`WHATSAPP_URL`)
+   - `index.html` and `contact.html` (search for `wa.me/917845645254`)
 
 ## Deploy to GitHub Pages
 

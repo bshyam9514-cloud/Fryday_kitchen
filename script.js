@@ -29,6 +29,16 @@ const foodData = {
     emoji: '🍰',
     name: 'Desserts',
     desc: 'Cakes, thick shakes, sundaes with all the toppings. The perfect ending to a perfect meal — or just a reward for existing.'
+  },
+  momos: {
+    emoji: '🥟',
+    name: 'Momos',
+    desc: 'Steamed, Fried, or Tandoori — juicy dumplings packed with flavor, served with spicy chutney. A snack that never disappoints.'
+  },
+  mojito: {
+    emoji: '🍹',
+    name: 'Mojito',
+    desc: 'Classic, Minty, or Berry Blast — cool, fizzy, and refreshing. The perfect sip to wash down all that good food.'
   }
 };
 
@@ -74,10 +84,10 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') closePopup()
 // Minimal QR-like visual (pattern-based SVG pointing to WhatsApp link)
 // For production, replace with a real QR library or use a QR API
 function generateQR(url) {
-  // Use a free QR API that works client-side via img tag
+  // Free QR API — works once deployed (no local file dependencies)
   const encoded = encodeURIComponent(url);
   return `<img
-    src="/home/anon/Downloads/qr-code.png"
+    src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=${encoded}&bgcolor=FFF8E7&color=1C1207&margin=4"
     alt="Scan to order on WhatsApp"
     width="160"
     height="160"
