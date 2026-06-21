@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FryDay Kitchen — Cloud Kitchen</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Boogaloo&family=Fredoka+One&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Diner checkered top border -->
+  <div class="checker-bar"></div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo-wrap">
+        <div class="custom-logo">
+          <div class="custom-logo">
+            <img src="/home/anon/Pictures/logo.png" alt="FryDay Kitchen Logo">
+          </div>
+        </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-text">EAT</div>
+    <div class="hero-content">
+      <h1 class="hero-title">Every Craving.<br/>One Kitchen.</h1>
+      <p class="hero-desc">Burgers stacked high, pizzas fired up, pasta that hugs back —<br/>all made in our cloud kitchen & rushed straight to you.</p>
+      <a class="btn-order" href="https://wa.me/917845645254?text=Hi" target="_blank" rel="noopener">
+        <span class="btn-icon">💬</span> Order on WhatsApp
+      </a>
+      <p class="hero-hint">Tap a dish below to see it come alive 👇</p>
+    </div>
+    <div class="hero-food-strip">
+      <div class="food-float" id="burger" title="Burgers">🍔</div>
+      <div class="food-float" id="pizza" title="Pizza">🍕</div>
+      <div class="food-float" id="fries" title="Fries">🍟</div>
+      <div class="food-float" id="sandwich" title="Sandwiches">🥪</div>
+      <div class="food-float" id="pasta" title="Pasta">🍝</div>
+      <div class="food-float" id="dessert" title="Desserts">🍰</div>
+    </div>
+  </section>
+
+  <!-- FOOD POPUP OVERLAY -->
+  <div class="food-popup" id="foodPopup">
+    <div class="popup-card">
+      <div class="popup-emoji" id="popupEmoji"></div>
+      <div class="popup-name" id="popupName"></div>
+      <div class="popup-desc" id="popupDesc"></div>
+      <a class="popup-order" href="https://wa.me/917845645254?text=hi" target="_blank" rel="noopener">Order This on WhatsApp 💬</a>
+      <button class="popup-close" id="popupClose">✕ Close</button>
+    </div>
+  </div>
+
+  <!-- VIBES SECTION -->
+  <section class="vibes">
+    <div class="vibes-inner">
+      <div class="vibe-card">
+        <span class="vibe-icon">⚡</span>
+        <h3>Lightning Fast</h3>
+        <p>Order on WhatsApp, get it at your door faster than you can say "extra cheese".</p>
+      </div>
+      <div class="vibe-card">
+        <span class="vibe-icon">🔥</span>
+        <h3>Fresh Every Time</h3>
+        <p>Made to order, never sitting under heat lamps. Your food, your timing.</p>
+      </div>
+      <div class="vibe-card">
+        <span class="vibe-icon">🎯</span>
+        <h3>No Menu Chaos</h3>
+        <p>Just tell us what you're craving. We handle the rest.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU TEASER -->
+  <section class="menu-teaser">
+    <div class="section-label">WHAT'S COOKING</div>
+    <h2 class="section-title">Six Categories of Happiness</h2>
+    <div class="menu-grid">
+      <div class="menu-item" data-food="burger">
+        <div class="menu-emoji">🍔</div>
+        <div class="menu-name">Burgers</div>
+        <div class="menu-hint">Classic, Double, Crispy</div>
+      </div>
+      <div class="menu-item" data-food="sandwich">
+        <div class="menu-emoji">🥪</div>
+        <div class="menu-name">Sandwiches</div>
+        <div class="menu-hint">Grilled, Club, Loaded</div>
+      </div>
+      <div class="menu-item" data-food="fries">
+        <div class="menu-emoji">🍟</div>
+        <div class="menu-name">Fries</div>
+        <div class="menu-hint">Seasoned, Cheesy, Loaded</div>
+      </div>
+      <div class="menu-item" data-food="pizza">
+        <div class="menu-emoji">🍕</div>
+        <div class="menu-name">Pizza</div>
+        <div class="menu-hint">Thin Crust, Pan, Stuffed</div>
+      </div>
+      <div class="menu-item" data-food="pasta">
+        <div class="menu-emoji">🍝</div>
+        <div class="menu-name">Pasta</div>
+        <div class="menu-hint">Arrabbiata, Alfredo, Pesto</div>
+      </div>
+      <div class="menu-item" data-food="dessert">
+        <div class="menu-emoji">🍰</div>
+        <div class="menu-name">Desserts</div>
+        <div class="menu-hint">Cakes, Shakes, Sundaes</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how">
+    <div class="section-label">HOW IT WORKS</div>
+    <h2 class="section-title">Easy as 1 – 2 – 3</h2>
+    <div class="how-steps">
+      <div class="how-step">
+        <div class="step-num">01</div>
+        <div class="step-icon">💬</div>
+        <h3>WhatsApp Us</h3>
+        <p>Tap the button, tell us what you want. No apps to install, no accounts to make.</p>
+      </div>
+      <div class="how-divider">→</div>
+      <div class="how-step">
+        <div class="step-num">02</div>
+        <div class="step-icon">🍳</div>
+        <h3>We Cook</h3>
+        <p>Your order goes straight to our kitchen. Fresh ingredients, cooked right away.</p>
+      </div>
+      <div class="how-divider">→</div>
+      <div class="how-step">
+        <div class="step-num">03</div>
+        <div class="step-icon">🛵</div>
+        <h3>We Deliver</h3>
+        <p>Hot and packed well. Straight to you, with real-time updates on WhatsApp.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA + QR -->
+  <section class="cta-section">
+    <div class="cta-inner">
+      <div class="cta-text">
+        <div class="section-label light">ORDER NOW</div>
+        <h2 class="cta-title">Hungry?<br/>Let's fix that.</h2>
+        <p class="cta-desc">Tap the button or scan the QR to open WhatsApp and place your order instantly.</p>
+        <a class="btn-order large" href="https://wa.me/917845645254?text=hi" target="_blank" rel="noopener">
+          <span class="btn-icon">💬</span> Order on WhatsApp
+        </a>
+      </div>
+      <div class="qr-wrap">
+        <div class="qr-frame">
+          <div class="qr-label-top">SCAN TO ORDER</div>
+          <div class="qr-box" id="qrBox">
+            <!-- QR SVG rendered by JS -->
+          </div>
+          <div class="qr-label-bottom">Opens WhatsApp instantly</div>
+        </div>
+        <div class="qr-arrow">← Scan me!</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+    <div class="footer-logo">🍔 FryDay Kitchen</div>
+      <p class="footer-text">A Cloud Kitchen — No dine-in. All flavor. 100% delivered.</p>
+      <p class="footer-small">© 2026 FryDay Kitchen. Made with 🔥 for food lovers.</p>
+    </div>
+  </footer>
+
+  <div class="checker-bar bottom"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
